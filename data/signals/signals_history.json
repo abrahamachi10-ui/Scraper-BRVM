@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T00:33:35.117214+00:00",
+  "generated_at": "2026-12-01T07:43:49.174486+00:00",
   "tickers": {
     "ABJC_ci": [
       {
@@ -1250,6 +1250,15 @@
         "last_price": 2400.0,
         "target_30d": 3216.43,
         "change_pct": 34.02,
+        "confidence": "Haute",
+        "trend": "UP"
+      },
+      {
+        "as_of": "2026-12-01",
+        "signal": "ACHAT FORT",
+        "last_price": 2545.0,
+        "target_30d": 3214.23,
+        "change_pct": 26.3,
         "confidence": "Haute",
         "trend": "UP"
       }
@@ -2505,6 +2514,15 @@
         "change_pct": 9.96,
         "confidence": "Haute",
         "trend": "UP"
+      },
+      {
+        "as_of": "2026-12-01",
+        "signal": "ACHAT",
+        "last_price": 8170.0,
+        "target_30d": 8872.36,
+        "change_pct": 8.6,
+        "confidence": "Haute",
+        "trend": "UP"
       }
     ],
     "BOABF_bf": [
@@ -3756,6 +3774,15 @@
         "last_price": 7310.0,
         "target_30d": 8351.18,
         "change_pct": 14.24,
+        "confidence": "Haute",
+        "trend": "UP"
+      },
+      {
+        "as_of": "2026-12-01",
+        "signal": "ACHAT FORT",
+        "last_price": 7295.0,
+        "target_30d": 8311.93,
+        "change_pct": 13.94,
         "confidence": "Haute",
         "trend": "UP"
       }
@@ -5011,6 +5038,15 @@
         "change_pct": 11.92,
         "confidence": "Haute",
         "trend": "UP"
+      },
+      {
+        "as_of": "2026-12-01",
+        "signal": "ACHAT FORT",
+        "last_price": 10500.0,
+        "target_30d": 11752.75,
+        "change_pct": 11.93,
+        "confidence": "Haute",
+        "trend": "UP"
       }
     ],
     "BOAM_ml": [
@@ -6262,6 +6298,15 @@
         "last_price": 5205.0,
         "target_30d": 5946.91,
         "change_pct": 14.25,
+        "confidence": "Haute",
+        "trend": "UP"
+      },
+      {
+        "as_of": "2026-12-01",
+        "signal": "ACHAT",
+        "last_price": 5500.0,
+        "target_30d": 5912.1,
+        "change_pct": 7.49,
         "confidence": "Haute",
         "trend": "UP"
       }
@@ -7517,6 +7562,15 @@
         "change_pct": 1.35,
         "confidence": "Haute",
         "trend": "UP"
+      },
+      {
+        "as_of": "2026-12-01",
+        "signal": "NEUTRE",
+        "last_price": 7500.0,
+        "target_30d": 7367.97,
+        "change_pct": -1.76,
+        "confidence": "Haute",
+        "trend": "DOWN"
       }
     ],
     "ECOC_ci": [
@@ -8768,6 +8822,15 @@
         "last_price": 13900.0,
         "target_30d": 14555.03,
         "change_pct": 4.71,
+        "confidence": "Haute",
+        "trend": "UP"
+      },
+      {
+        "as_of": "2026-12-01",
+        "signal": "ACHAT",
+        "last_price": 13700.0,
+        "target_30d": 14308.87,
+        "change_pct": 4.44,
         "confidence": "Haute",
         "trend": "UP"
       }
@@ -10023,6 +10086,15 @@
         "change_pct": 28.91,
         "confidence": "Haute",
         "trend": "UP"
+      },
+      {
+        "as_of": "2026-12-01",
+        "signal": "ACHAT FORT",
+        "last_price": 1665.0,
+        "target_30d": 2258.13,
+        "change_pct": 35.62,
+        "confidence": "Haute",
+        "trend": "UP"
       }
     ],
     "ORGT_tg": [
@@ -11274,6 +11346,15 @@
         "last_price": 2310.0,
         "target_30d": 2524.69,
         "change_pct": 9.29,
+        "confidence": "Moyenne",
+        "trend": "UP"
+      },
+      {
+        "as_of": "2026-12-01",
+        "signal": "ACHAT",
+        "last_price": 2315.0,
+        "target_30d": 2437.63,
+        "change_pct": 5.3,
         "confidence": "Moyenne",
         "trend": "UP"
       }
@@ -12529,6 +12610,15 @@
         "change_pct": -0.11,
         "confidence": "Moyenne",
         "trend": "DOWN"
+      },
+      {
+        "as_of": "2026-12-01",
+        "signal": "NEUTRE",
+        "last_price": 3500.0,
+        "target_30d": 3407.41,
+        "change_pct": -2.65,
+        "confidence": "Moyenne",
+        "trend": "DOWN"
       }
     ],
     "SAFC_ci": [
@@ -13780,6 +13870,15 @@
         "last_price": 3115.0,
         "target_30d": 3615.61,
         "change_pct": 16.07,
+        "confidence": "Basse",
+        "trend": "UP"
+      },
+      {
+        "as_of": "2026-12-01",
+        "signal": "ACHAT",
+        "last_price": 3300.0,
+        "target_30d": 3503.0,
+        "change_pct": 6.15,
         "confidence": "Basse",
         "trend": "UP"
       }
@@ -15035,6 +15134,15 @@
         "change_pct": 20.58,
         "confidence": "Haute",
         "trend": "UP"
+      },
+      {
+        "as_of": "2026-12-01",
+        "signal": "ACHAT FORT",
+        "last_price": 1750.0,
+        "target_30d": 2114.21,
+        "change_pct": 20.81,
+        "confidence": "Haute",
+        "trend": "UP"
       }
     ],
     "SIVC_ci": [
@@ -16286,6 +16394,15 @@
         "last_price": 1365.0,
         "target_30d": 1572.53,
         "change_pct": 15.2,
+        "confidence": "Moyenne",
+        "trend": "UP"
+      },
+      {
+        "as_of": "2026-12-01",
+        "signal": "ACHAT FORT",
+        "last_price": 1265.0,
+        "target_30d": 1593.78,
+        "change_pct": 25.99,
         "confidence": "Moyenne",
         "trend": "UP"
       }
@@ -17541,6 +17658,15 @@
         "change_pct": 7.84,
         "confidence": "Haute",
         "trend": "UP"
+      },
+      {
+        "as_of": "2026-12-01",
+        "signal": "ACHAT",
+        "last_price": 34500.0,
+        "target_30d": 37199.98,
+        "change_pct": 7.83,
+        "confidence": "Haute",
+        "trend": "UP"
       }
     ],
     "SNTS_sn": [
@@ -18792,6 +18918,15 @@
         "last_price": 3575.0,
         "target_30d": 26956.78,
         "change_pct": 654.04,
+        "confidence": "Basse",
+        "trend": "UP"
+      },
+      {
+        "as_of": "2026-12-01",
+        "signal": "ACHAT FORT",
+        "last_price": 3600.0,
+        "target_30d": 26780.7,
+        "change_pct": 643.91,
         "confidence": "Basse",
         "trend": "UP"
       }
@@ -20047,6 +20182,15 @@
         "change_pct": -35.04,
         "confidence": "Moyenne",
         "trend": "DOWN"
+      },
+      {
+        "as_of": "2026-12-01",
+        "signal": "VENTE FORTE",
+        "last_price": 2350.0,
+        "target_30d": 1536.92,
+        "change_pct": -34.6,
+        "confidence": "Moyenne",
+        "trend": "DOWN"
       }
     ],
     "TTLC_ci": [
@@ -21300,6 +21444,15 @@
         "change_pct": 3.22,
         "confidence": "Haute",
         "trend": "UP"
+      },
+      {
+        "as_of": "2026-12-01",
+        "signal": "NEUTRE",
+        "last_price": 2960.0,
+        "target_30d": 2986.58,
+        "change_pct": 0.9,
+        "confidence": "Haute",
+        "trend": "UP"
       }
     ],
     "UNLC_ci": [
@@ -22547,6 +22700,15 @@
       },
       {
         "as_of": "2026-11-28",
+        "signal": "ACHAT FORT",
+        "last_price": 38850.0,
+        "target_30d": 47582.35,
+        "change_pct": 22.48,
+        "confidence": "Moyenne",
+        "trend": "UP"
+      },
+      {
+        "as_of": "2026-12-01",
         "signal": "ACHAT FORT",
         "last_price": 38850.0,
         "target_30d": 47582.35,
@@ -23806,6 +23968,15 @@
         "change_pct": 13.88,
         "confidence": "Moyenne",
         "trend": "UP"
+      },
+      {
+        "as_of": "2026-12-01",
+        "signal": "ACHAT FORT",
+        "last_price": 1690.0,
+        "target_30d": 1926.9,
+        "change_pct": 14.02,
+        "confidence": "Moyenne",
+        "trend": "UP"
       }
     ],
     "LNBB_bj": [
@@ -25023,6 +25194,15 @@
         "change_pct": 13.49,
         "confidence": "Haute",
         "trend": "UP"
+      },
+      {
+        "as_of": "2026-12-01",
+        "signal": "ACHAT FORT",
+        "last_price": 3845.0,
+        "target_30d": 4427.5,
+        "change_pct": 15.15,
+        "confidence": "Haute",
+        "trend": "UP"
       }
     ],
     "SEMC_ci": [
@@ -26141,6 +26321,15 @@
         "change_pct": 46.43,
         "confidence": "Haute",
         "trend": "UP"
+      },
+      {
+        "as_of": "2026-12-01",
+        "signal": "ACHAT FORT",
+        "last_price": 1495.0,
+        "target_30d": 2189.14,
+        "change_pct": 46.43,
+        "confidence": "Haute",
+        "trend": "UP"
       }
     ],
     "BICB_bj": [
@@ -27230,6 +27419,15 @@
         "last_price": 7050.0,
         "target_30d": 6627.9,
         "change_pct": -5.99,
+        "confidence": "Haute",
+        "trend": "DOWN"
+      },
+      {
+        "as_of": "2026-12-01",
+        "signal": "VENTE",
+        "last_price": 7055.0,
+        "target_30d": 6594.65,
+        "change_pct": -6.53,
         "confidence": "Haute",
         "trend": "DOWN"
       }
@@ -28323,6 +28521,15 @@
         "change_pct": 17.97,
         "confidence": "Haute",
         "trend": "UP"
+      },
+      {
+        "as_of": "2026-12-01",
+        "signal": "ACHAT FORT",
+        "last_price": 28000.0,
+        "target_30d": 32832.57,
+        "change_pct": 17.26,
+        "confidence": "Haute",
+        "trend": "UP"
       }
     ],
     "BNBC_ci": [
@@ -29414,6 +29621,15 @@
         "change_pct": 3.01,
         "confidence": "Moyenne",
         "trend": "UP"
+      },
+      {
+        "as_of": "2026-12-01",
+        "signal": "NEUTRE",
+        "last_price": 1700.0,
+        "target_30d": 1667.88,
+        "change_pct": -1.89,
+        "confidence": "Moyenne",
+        "trend": "DOWN"
       }
     ],
     "BOAN_ne": [
@@ -30503,6 +30719,15 @@
         "last_price": 4495.0,
         "target_30d": 5251.44,
         "change_pct": 16.83,
+        "confidence": "Haute",
+        "trend": "UP"
+      },
+      {
+        "as_of": "2026-12-01",
+        "signal": "ACHAT FORT",
+        "last_price": 4480.0,
+        "target_30d": 5206.23,
+        "change_pct": 16.21,
         "confidence": "Haute",
         "trend": "UP"
       }
@@ -31596,6 +31821,15 @@
         "change_pct": 11.65,
         "confidence": "Moyenne",
         "trend": "UP"
+      },
+      {
+        "as_of": "2026-12-01",
+        "signal": "ACHAT FORT",
+        "last_price": 2500.0,
+        "target_30d": 2754.62,
+        "change_pct": 10.18,
+        "confidence": "Moyenne",
+        "trend": "UP"
       }
     ],
     "CBIBF_bf": [
@@ -32685,6 +32919,15 @@
         "last_price": 24000.0,
         "target_30d": 33504.94,
         "change_pct": 39.6,
+        "confidence": "Haute",
+        "trend": "UP"
+      },
+      {
+        "as_of": "2026-12-01",
+        "signal": "ACHAT FORT",
+        "last_price": 25800.0,
+        "target_30d": 33356.66,
+        "change_pct": 29.29,
         "confidence": "Haute",
         "trend": "UP"
       }
@@ -33778,6 +34021,15 @@
         "change_pct": 8.78,
         "confidence": "Moyenne",
         "trend": "UP"
+      },
+      {
+        "as_of": "2026-12-01",
+        "signal": "NEUTRE",
+        "last_price": 1160.0,
+        "target_30d": 1143.04,
+        "change_pct": -1.46,
+        "confidence": "Moyenne",
+        "trend": "DOWN"
       }
     ],
     "CIEC_ci": [
@@ -34867,6 +35119,15 @@
         "last_price": 4230.0,
         "target_30d": 5845.77,
         "change_pct": 38.2,
+        "confidence": "Haute",
+        "trend": "UP"
+      },
+      {
+        "as_of": "2026-12-01",
+        "signal": "ACHAT FORT",
+        "last_price": 4250.0,
+        "target_30d": 5843.58,
+        "change_pct": 37.5,
         "confidence": "Haute",
         "trend": "UP"
       }
@@ -35960,6 +36221,15 @@
         "change_pct": 21.76,
         "confidence": "Basse",
         "trend": "UP"
+      },
+      {
+        "as_of": "2026-12-01",
+        "signal": "ACHAT FORT",
+        "last_price": 1350.0,
+        "target_30d": 1641.44,
+        "change_pct": 21.59,
+        "confidence": "Basse",
+        "trend": "UP"
       }
     ],
     "NSBC_ci": [
@@ -37049,6 +37319,15 @@
         "last_price": 15995.0,
         "target_30d": 16206.67,
         "change_pct": 1.32,
+        "confidence": "Haute",
+        "trend": "UP"
+      },
+      {
+        "as_of": "2026-12-01",
+        "signal": "ACHAT",
+        "last_price": 15000.0,
+        "target_30d": 15676.98,
+        "change_pct": 4.51,
         "confidence": "Haute",
         "trend": "UP"
       }
@@ -38142,6 +38421,15 @@
         "change_pct": 10.41,
         "confidence": "Haute",
         "trend": "UP"
+      },
+      {
+        "as_of": "2026-12-01",
+        "signal": "ACHAT",
+        "last_price": 11850.0,
+        "target_30d": 12834.8,
+        "change_pct": 8.31,
+        "confidence": "Haute",
+        "trend": "UP"
       }
     ],
     "ONTBF_bf": [
@@ -39231,6 +39519,15 @@
         "last_price": 2950.0,
         "target_30d": 3059.94,
         "change_pct": 3.73,
+        "confidence": "Haute",
+        "trend": "UP"
+      },
+      {
+        "as_of": "2026-12-01",
+        "signal": "ACHAT",
+        "last_price": 2800.0,
+        "target_30d": 3053.47,
+        "change_pct": 9.05,
         "confidence": "Haute",
         "trend": "UP"
       }
@@ -40324,6 +40621,15 @@
         "change_pct": 16.63,
         "confidence": "Haute",
         "trend": "UP"
+      },
+      {
+        "as_of": "2026-12-01",
+        "signal": "ACHAT FORT",
+        "last_price": 18300.0,
+        "target_30d": 20757.45,
+        "change_pct": 13.43,
+        "confidence": "Haute",
+        "trend": "UP"
       }
     ],
     "PALC_ci": [
@@ -41413,6 +41719,15 @@
         "last_price": 7350.0,
         "target_30d": 7267.26,
         "change_pct": -1.13,
+        "confidence": "Haute",
+        "trend": "DOWN"
+      },
+      {
+        "as_of": "2026-12-01",
+        "signal": "NEUTRE",
+        "last_price": 7310.0,
+        "target_30d": 7249.98,
+        "change_pct": -0.82,
         "confidence": "Haute",
         "trend": "DOWN"
       }
@@ -42506,6 +42821,15 @@
         "change_pct": 34.49,
         "confidence": "Moyenne",
         "trend": "UP"
+      },
+      {
+        "as_of": "2026-12-01",
+        "signal": "ACHAT FORT",
+        "last_price": 1390.0,
+        "target_30d": 1984.87,
+        "change_pct": 42.8,
+        "confidence": "Moyenne",
+        "trend": "UP"
       }
     ],
     "SDCC_ci": [
@@ -43595,6 +43919,15 @@
         "last_price": 10150.0,
         "target_30d": 12581.42,
         "change_pct": 23.95,
+        "confidence": "Haute",
+        "trend": "UP"
+      },
+      {
+        "as_of": "2026-12-01",
+        "signal": "ACHAT FORT",
+        "last_price": 10005.0,
+        "target_30d": 12423.94,
+        "change_pct": 24.18,
         "confidence": "Haute",
         "trend": "UP"
       }
@@ -44688,6 +45021,15 @@
         "change_pct": 13.86,
         "confidence": "Haute",
         "trend": "UP"
+      },
+      {
+        "as_of": "2026-12-01",
+        "signal": "ACHAT FORT",
+        "last_price": 2725.0,
+        "target_30d": 3143.9,
+        "change_pct": 15.37,
+        "confidence": "Haute",
+        "trend": "UP"
       }
     ],
     "SGBC_ci": [
@@ -45777,6 +46119,15 @@
         "last_price": 36200.0,
         "target_30d": 39450.71,
         "change_pct": 8.98,
+        "confidence": "Haute",
+        "trend": "UP"
+      },
+      {
+        "as_of": "2026-12-01",
+        "signal": "ACHAT",
+        "last_price": 36000.0,
+        "target_30d": 39427.32,
+        "change_pct": 9.52,
         "confidence": "Haute",
         "trend": "UP"
       }
@@ -46870,6 +47221,15 @@
         "change_pct": 14.94,
         "confidence": "Haute",
         "trend": "UP"
+      },
+      {
+        "as_of": "2026-12-01",
+        "signal": "ACHAT FORT",
+        "last_price": 7200.0,
+        "target_30d": 8099.43,
+        "change_pct": 12.49,
+        "confidence": "Haute",
+        "trend": "UP"
       }
     ],
     "SICC_ci": [
@@ -47959,6 +48319,15 @@
         "last_price": 8400.0,
         "target_30d": 9274.01,
         "change_pct": 10.4,
+        "confidence": "Haute",
+        "trend": "UP"
+      },
+      {
+        "as_of": "2026-12-01",
+        "signal": "ACHAT FORT",
+        "last_price": 8400.0,
+        "target_30d": 9313.41,
+        "change_pct": 10.87,
         "confidence": "Haute",
         "trend": "UP"
       }
@@ -49052,6 +49421,15 @@
         "change_pct": -5.78,
         "confidence": "Haute",
         "trend": "DOWN"
+      },
+      {
+        "as_of": "2026-12-01",
+        "signal": "NEUTRE",
+        "last_price": 16555.0,
+        "target_30d": 16325.85,
+        "change_pct": -1.38,
+        "confidence": "Haute",
+        "trend": "DOWN"
       }
     ],
     "SOGC_ci": [
@@ -50141,6 +50519,15 @@
         "last_price": 7230.0,
         "target_30d": 7289.31,
         "change_pct": 0.82,
+        "confidence": "Haute",
+        "trend": "UP"
+      },
+      {
+        "as_of": "2026-12-01",
+        "signal": "NEUTRE",
+        "last_price": 7150.0,
+        "target_30d": 7239.88,
+        "change_pct": 1.26,
         "confidence": "Haute",
         "trend": "UP"
       }
@@ -51234,6 +51621,15 @@
         "change_pct": -0.59,
         "confidence": "Haute",
         "trend": "DOWN"
+      },
+      {
+        "as_of": "2026-12-01",
+        "signal": "NEUTRE",
+        "last_price": 7505.0,
+        "target_30d": 7524.74,
+        "change_pct": 0.26,
+        "confidence": "Haute",
+        "trend": "UP"
       }
     ],
     "STBC_ci": [
@@ -52325,6 +52721,15 @@
         "change_pct": 1.59,
         "confidence": "Haute",
         "trend": "UP"
+      },
+      {
+        "as_of": "2026-12-01",
+        "signal": "NEUTRE",
+        "last_price": 20200.0,
+        "target_30d": 20102.45,
+        "change_pct": -0.48,
+        "confidence": "Haute",
+        "trend": "DOWN"
       }
     ],
     "TTLS_sn": [
@@ -53414,6 +53819,15 @@
         "last_price": 3315.0,
         "target_30d": 3779.64,
         "change_pct": 14.02,
+        "confidence": "Haute",
+        "trend": "UP"
+      },
+      {
+        "as_of": "2026-12-01",
+        "signal": "ACHAT",
+        "last_price": 3445.0,
+        "target_30d": 3781.83,
+        "change_pct": 9.78,
         "confidence": "Haute",
         "trend": "UP"
       }
